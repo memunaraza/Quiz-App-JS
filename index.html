@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Portal - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="login-page">
+
+    <div class="login-wrapper">
+        <div class="login-side-image">
+            <div class="overlay-content">
+                <h1>Welcome Back!</h1>
+                <p>Test your skills with our professional assessment platform.</p>
+            </div>
+        </div>
+
+        <div class="login-form-area">
+            <div class="form-header">
+                <i class="fas fa-user-shield"></i>
+                <h2>User Login</h2>
+            </div>
+            
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="username" placeholder="Enter your name">
+            </div>
+            
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" id="useremail" placeholder="Enter your email">
+            </div>
+
+            <button onclick="handleLogin()" class="start-btn">
+                Login & Start <i class="fas fa-sign-in-alt"></i>
+            </button>
+            <p class="footer-text">Don't have an account? <a href="#">Register here</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
